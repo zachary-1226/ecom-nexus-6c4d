@@ -1,0 +1,5 @@
+django>=3.2,<4.0
+django-import-export
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
